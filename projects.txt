@@ -1,0 +1,6 @@
+4. Twitter clone
+5. Recipe apps
+2. expense tracker
+3. book recommendation app
+6. Instagram clone (socila media application)
+1. todo application
